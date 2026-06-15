@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brainseg-utils"
+version = "0.1.0"
+description = "Lightweight research utilities for BraTS-style brain tumor segmentation"
+authors = [{name = "Dipendra Thapa", email = "your@email.com"}]
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["brats", "brain tumor", "segmentation", "medical imaging", "nifti"]
+dependencies = [
+    "nibabel>=3.0",
+    "numpy>=1.21",
+    "matplotlib>=3.4",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=1.9"]
+
+[project.urls]
+Homepage = "https://github.com/Dipendra367/brainseg-utils"
